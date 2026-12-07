@@ -38,8 +38,8 @@ I'm a **Java Full Stack Developer** who builds scalable, production-grade system
 - 🚀 **Full Stack Development** — Java, Spring Boot, REST APIs, React
 - ☁️ **Cloud & Multi-Cloud Deployment** — AWS (EC2, S3, Lambda, Glue, Athena), Azure, GCP
 - ⚙️ **DevOps** — CI/CD pipelines with Jenkins, GitHub Actions, GitLab CI, and Docker containerization
-- 🧠 **Daily DSA Practice** — sharpening problem-solving and system design thinking every day
-- 🏗️ **Currently Building** — a Java-based Operating System simulation covering process scheduling, memory management, file systems, and system calls, built on solid OOP and system-design principles
+- 🧠 ** DSA Practice** — sharpening problem-solving and system design thinking every day
+
 
 I care about writing clean, well-architected code and shipping things that actually run reliably in production — not just in a demo.
 
